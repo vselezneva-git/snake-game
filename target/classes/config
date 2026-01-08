@@ -1,0 +1,7 @@
+height=30
+width=30
+food_static=5
+name=ggame5678
+delay=300
+can_join=true
+player=Player
